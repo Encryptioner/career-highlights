@@ -6,7 +6,8 @@
     {"year": 2019, "projects": 1, "complexity": 4, "focus": "Real-Time Systems"},
     {"year": 2022, "projects": 2, "complexity": 5, "focus": "Full-Stack Enterprise"},
     {"year": 2024, "projects": 1, "complexity": 2, "focus": "Professional Presence"},
-    {"year": 2025, "projects": 6, "complexity": 5, "focus": "AI Innovation"}
+    {"year": 2025, "projects": 6, "complexity": 5, "focus": "AI Innovation"},
+    {"year": 2026, "projects": 4, "complexity": 5, "focus": "Developer Tooling"}
   ],
 
   "technology_evolution": [
@@ -36,7 +37,8 @@
     "2019": ["Django Channels", "WebSockets", "Redis", "Celery"],
     "2022": ["TypeScript", "Vue.js", "NestJS", "MongoDB", "Docker"],
     "2024": ["Responsive Design", "Performance Optimization", "GitHub Pages"],
-    "2025": ["WebAssembly", "Browser AI", "PWA", "Systems Programming"]
+    "2025": ["WebAssembly", "Browser AI", "PWA", "Systems Programming"],
+    "2026": ["AI Code Review", "QA Automation", "Offline-first PWA", "Zero-backend Apps"]
   },
 
   "complexity_distribution": {
@@ -54,7 +56,8 @@
     {"year": 2019, "milestone": "Real-Time Communication"},
     {"year": 2022, "milestone": "Enterprise Architecture"},
     {"year": 2024, "milestone": "Professional Presence"},
-    {"year": 2025, "milestone": "Browser AI Breakthrough"}
+    {"year": 2025, "milestone": "Browser AI Breakthrough"},
+    {"year": 2026, "milestone": "AI QA Tester"}
   ],
 
   "impact_metrics": {

@@ -6,7 +6,7 @@ Tags: Special Entry
 
 **Yearly Highlights** of [Mir Mursalin Ankur’s](https://encryptioner.github.io/) work in [Nerddevs Ltd](https://www.nerddevs.com/)
 
-*Last Updated: September 01, 2025*
+*Last Updated: December 01, 2026*
 
 ---
 
@@ -63,6 +63,19 @@ Throughout each stage of my career, I have stayed true to a few principles: lear
 - **Knowledge Transfer**: Documentation, team training, technical presentations
 - **Quality First**: Testing frameworks, code standards, production reliability
 - **Continuous Learning**: Staying current with technology trends and best practices
+
+---
+
+# 2026: Product Scale-Up, Multi-Stream Delivery & AI-Assisted Engineering
+
+## Major Contributions & Improvements
+
+- **Learner and Parent Experience:** Shipped the parent portal, student portal and dashboard, guardian panel and discussion board on Biddaan, giving families visibility into progress and a way to communicate
+- **Deeper Learning Product:** Delivered an offline quiz system, question bank allocation, a creative-question and LaTeX question paper builder, batch course payment mode, flexible bundle courses and branch management
+- **Access, Billing and Insights:** Reworked role-based access control down to route and package-level permissions, added per-company SMS templates and subscription usage tracking, and built per-company usage insights (traffic, CDN and S3 usage, cost estimates and statements) across Admin, Student and EMS
+- **Scale, Quality and Reliability:** Moved the student portal to a multi-node setup with tuned nginx and cut its CPU and bandwidth use; moved backend builds into the pipeline with release tarballs rolled across autoscaler nodes to save build minutes; drove lint errors from 200+ to 0 after a security audit, added git pre-push hooks, reviewed 480+ PRs and supported 44+ deployments in H1, and cut image storage 96% (793 MB to 30 MB) with a WebP migration
+- **Biddaan EMS:** Stood up a new school-management product from an empty repo to a dev server with an automated pipeline in about two weeks, then added bKash integration for subscription payments and SMS purchase and a redesigned company payments and subscription flow (bills, prepaid credit, refunds, pause and resume)
+- **New Delivery Streams:** Delivered an Electron application for FahamTech Aristo Pharma in about 7 working days, hardened and released the FT platform as transition owner (secret rotation, device limits, super-admin-only data exports) and onboarded Sijdah Academy from scratch
 
 ---
 

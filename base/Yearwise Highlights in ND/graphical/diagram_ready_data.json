@@ -6,13 +6,14 @@
     {"year": 2022, "role": "Senior Software Engineer", "projects": 7, "focus": "Advanced Architecture", "complexity": 4, "users": 100000},
     {"year": 2023, "role": "Senior Software Engineer", "projects": 8, "focus": "Scalable AI Platforms", "complexity": 4, "users": 200000},
     {"year": 2024, "role": "Lead Software Engineer", "projects": 7, "focus": "Leadership Excellence", "complexity": 5, "users": 80000},
-    {"year": 2025, "role": "Lead Software Engineer", "projects": 8, "focus": "AI Integration & Architecture", "complexity": 5, "users": 80000}
+    {"year": 2025, "role": "Lead Software Engineer", "projects": 8, "focus": "AI Integration & Architecture", "complexity": 5, "users": 80000},
+    {"year": 2026, "role": "Lead Software Engineer", "projects": 5, "focus": "Product Scale-Up & Multi-Stream Delivery", "complexity": 5, "users": 80000}
   ],
 
   "role_progression": [
     {"role": "Software Engineer", "years": "2019-2021", "duration": 3, "focus": "Foundation & Growth"},
     {"role": "Senior Software Engineer", "years": "2022-2023", "duration": 2, "focus": "Technical Excellence"},
-    {"role": "Lead Software Engineer", "years": "2024-2025", "duration": 2, "focus": "Strategic Leadership"}
+    {"role": "Lead Software Engineer", "years": "2024-2026", "duration": 3, "focus": "Strategic Leadership"}
   ],
 
   "technology_evolution": [
@@ -50,7 +51,8 @@
     "2022": ["TypeScript Mastery", "Testing Frameworks", "Blockchain", "Docker"],
     "2023": ["Flutter Excellence", "Advanced AI", "200k+ User Scale", "MongoDB"],
     "2024": ["Team Leadership", "Enterprise Architecture", "Multi-tenancy", "Mentorship"],
-    "2025": ["Real-time Audio AI", "Multi-company SaaS", "Strategic Planning", "WebAssembly"]
+    "2025": ["Real-time Audio AI", "Multi-company SaaS", "Strategic Planning", "WebAssembly"],
+    "2026": ["Multi-node Scaling", "Payments & Billing", "AI-Assisted Engineering", "Security Hardening"]
   },
 
   "user_scale_milestones": [
@@ -68,7 +70,8 @@
     {"year": 2022, "milestone": "Senior Promotion & 100k+ Users"},
     {"year": 2023, "milestone": "200k+ Users & Advanced AI"},
     {"year": 2024, "milestone": "Lead Promotion & Enterprise AI"},
-    {"year": 2025, "milestone": "Revolutionary Real-Time Audio AI"}
+    {"year": 2025, "milestone": "Revolutionary Real-Time Audio AI"},
+    {"year": 2026, "milestone": "New School-Management Product Bootstrapped in Two Weeks"}
   ],
 
   "leadership_metrics": {

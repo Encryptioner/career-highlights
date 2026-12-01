@@ -6,7 +6,7 @@ Tags: Special Entry
 
 **Yearly Highlights** of [Mir Mursalin Ankur's](https://encryptioner.github.io/) work outside the regular office
 
-*Last Updated: November 22, 2025*
+*Last Updated: December 01, 2026*
 
 ---
 
@@ -56,6 +56,18 @@ Throughout each stage of this journey, I have stayed true to core principles: le
 - **Version Control**: Git workflows, branching strategies, commit message standards
 - **Architecture**: Modular design, separation of concerns, scalable patterns
 - **Community Impact**: Building tools that other developers can learn from and build upon
+
+---
+
+# 2026: Developer Tooling, Privacy-First Apps & Public Utilities
+
+## Major Focus Areas
+
+- **Developer Tooling:** Branchdiff, a visual git diff with zero-install AI code review and resolve, detached QA runs, an AI QA tester that walks cases in a recorded browser, QA demo videos with voice-over and a free account system
+- **Public Utilities:** Public Websites hub with the offline-first CGPA Calculator PWA for Bangladesh honours students and a code formatter (beautify, minify, preview)
+- **Zero-Backend Apps:** Personal Finance App that syncs to the user's own Google Drive; CloudNest multi-Drive dashboard
+- **Knowledge Sharing:** Blogs with a Substack publishing CLI and field reports such as the Bun migration
+- **Automation:** md2pdf script and a shared repo for experiments and one-off tools
 
 ---
 

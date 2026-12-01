@@ -15,7 +15,11 @@
     {"name": "BD Gas", "start": 2024, "end": 2025, "category": "Government", "complexity": 4, "status": "Ongoing"},
     {"name": "Fax App", "start": 2024, "end": 2025, "category": "Utility", "complexity": 2, "status": "Ongoing"},
     {"name": "Shopify CRM Chat", "start": 2025, "end": 2025, "category": "E-commerce", "complexity": 4, "status": "Ongoing"},
-    {"name": "Biddaan", "start": 2025, "end": 2025, "category": "Education", "complexity": 5, "status": "Ongoing"}
+    {"name": "Biddaan", "start": 2025, "end": 2026, "category": "Education", "complexity": 5, "status": "Ongoing"},
+    {"name": "Biddaan EMS", "start": 2026, "end": 2026, "category": "Education", "complexity": 4, "status": "Ongoing"},
+    {"name": "FT Transition", "start": 2026, "end": 2026, "category": "Education", "complexity": 3, "status": "Completed"},
+    {"name": "FahamTech Aristo Pharma", "start": 2026, "end": 2026, "category": "Enterprise", "complexity": 3, "status": "Completed"},
+    {"name": "Sijdah Academy", "start": 2026, "end": 2026, "category": "Education", "complexity": 3, "status": "Ongoing"}
   ],
 
   "project_categories": {

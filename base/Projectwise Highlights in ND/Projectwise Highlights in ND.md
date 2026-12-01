@@ -6,7 +6,7 @@ Tags: Special Entry
 
 **Projectwise Highlights** of [Mir Mursalin Ankur’s](https://encryptioner.github.io/) work in [Nerddevs Ltd](https://www.nerddevs.com/)
 
-*Last Updated: September 01, 2025*
+*Last Updated: December 01, 2026*
 
 ---
 
@@ -23,6 +23,75 @@ I have led teams on high-impact projects, architecting scalable solutions servin
 Beyond delivery, I’ve championed automation and productivity, introduced CI/CD pipelines, and built tools to streamline workflows. I’ve invested in knowledge sharing through mentorship, technical sessions, and blogs, while fostering collaboration, setting standards, and learning from peers.
 
 At the core, my focus has always been on building maintainable, impactful solutions that create real business value—while growing alongside the people and teams I work with.
+
+---
+
+# Biddaan EMS (2026 - Present)
+
+**Contribution Overview:** As team lead, bootstrapped a school-management product from an empty repository to a dev server with an automated deployment pipeline in about two weeks, then extended it with payments, usage reporting and QA-driven fixes.
+
+- **Key Tools**
+    - Vite, TypeScript, Tailwind CSS, Bitbucket Pipelines, AWS S3 and CloudFront, nginx
+
+### Root and Company Admin (Full-Stack Website)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - Set up repo, board, Slack notifications, S3 and CloudFront buckets, nginx files, database seeding, migrations and deployment documentation
+        - Defined agentic-coding rules and skills; added multi-language support, including in error notifications
+        - Integrated bKash for company subscription payment and SMS purchase
+        - Redesigned company payments and subscriptions: bills, prepaid credit, refunds, pause and resume, write-off, with audit and QA test cases
+        - Fixed academic setup, admission, exam and result flows through QA; started automated QA videos with voice and subtitles from test cases
+        - Planned the production setup: extra app servers, separate DB and Redis servers, deployment runbook and nginx template
+        - Added company usage reports with CDN and S3 usage per school; updated institution terminology system-wide
+
+---
+
+# FT Transition (2026)
+
+**Contribution Overview:** Took over the FT Education platform as transition owner: security hardening, staged releases and handover documentation across several web apps.
+
+
+### Platform (Multiple Web Apps)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - Removed static secrets from the codebase, rotated secrets and third-party credentials, forced all students to re-login and reset production passwords and sessions
+        - Added a two-device login limit with super-admin reset and change-password controls
+        - Built deployment scripts with database backup; released through staging then production (Releases 5, 6 and 7)
+        - Restricted data exports to Super Admin with safe streaming; let the Exam Manager role download the leaderboard
+        - Added a coupon option for students of earlier courses, home banner management and admin-configurable Class 8, 9 and 10 home tiles
+        - Fixed a production memory overload and a slow-server issue; maintained delivery logs and handover documentation
+
+---
+
+# FahamTech Aristo Pharma (2026)
+
+**Contribution Overview:** New client stream delivered end-to-end in about 7 working days: site visit, Windows PC with MS SQL and git repo setup, then an Electron graph application with configuration wiring and Windows testing.
+
+
+### Desktop (Electron Application)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - Site visit and environment setup (Windows PC, MS SQL, git repo)
+        - Electron graph application built and tested on Windows
+
+---
+
+# Sijdah Academy (2026)
+
+**Contribution Overview:** Onboarded from scratch: project scoping, its own repository, dev server on Node 24, Bangla admin-side translation, project board, Bitbucket, Slack notifications and first configuration code.
+
+
+### Admin and Public (Full-Stack Website)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - Scoped the project and set up repos, tickets and example files; moved the codebase and documentation to its own identity
+        - Set up nginx, dev server, database and seed-data approach; automated video testing
+        - Bangla translation for the admin side; project board, Bitbucket and Slack notifications connected
+        - Planned the net-profit calculation feature
 
 ---
 

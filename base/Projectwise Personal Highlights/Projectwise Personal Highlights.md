@@ -6,7 +6,7 @@ Tags: Special Entry
 
 **Projectwise Highlights** of [Mir Mursalin Ankur's](https://encryptioner.github.io/) work outside the regular office
 
-*Last Updated: November 22, 2025*
+*Last Updated: December 1, 2026*
 
 ---
 
@@ -54,6 +54,55 @@ At the core, my focus has always been on building maintainable, impactful soluti
 - **Documentation**: API documentation, technical writing, README creation
 - **Version Control**: Git workflows, branching strategies, commit message standards
 - **Architecture**: Modular design, separation of concerns, scalable patterns
+
+---
+
+# Branchdiff (2026)
+
+**Project Overview:** Visual git and file diff in the browser with AI-supported code review and resolve, GitHub and Bitbucket sync and persistent sessions. Code stays on the user's machine; AI features use a free account that only counts runs.
+
+- **Key Tools**
+    - TypeScript, React, SQLite, Git; Firebase accounts; Deno and Cloudflare trial relays
+- **References**
+    - https://encryptioner.github.io/branchdiff-releases/
+
+### Public (Web App and CLI)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - Zero-install `code review` and `code resolve` commands for AI review and fixes
+        - Detached QA runs, QA demo videos with captions, narration and multi-language voice-over, QA bundle and estimate
+        - AI QA tester mode: an AI walks web cases in a recorded browser and produces a round video with an ai-checked verdict
+        - Account system with coupons, invites, device list and per-feature limits; usage reported in tokens; Paddle payment design
+        - Security hardening of the account gate, trial relay, sign-in and QA secret masking; context skill to carry AI context across devices
+
+---
+
+# Public Websites and CGPA Calculator (2026)
+
+**Project Overview:** One hub of small, free, no-tracking web apps, starting with an offline-first PWA that calculates GPA and CGPA for Bangladesh honours students.
+
+- **References**
+    - https://encryptioner.github.io/public-websites/
+
+### Public (Static Websites)
+
+- **Highlights**
+    - **Highlights of 2026**
+        - CGPA Calculator covers 35 institutions including National University, BUET/RUET/KUET/CUET and private universities
+        - Code formatter tool: beautify, minify and preview with CSV/PDF print, smart file names and a Bangla font stack, responsive on phones and tablets
+        - Zero accounts and zero analytics; data never leaves the browser
+
+---
+
+# Personal Finance App (2026)
+
+**Project Overview:** Zero-backend personal finance PWA. Transactions sync to the user's own Google Drive.
+
+- **Key Tools**
+    - Vite 8, React 19, Tailwind v4, Vitest, Playwright, Google Drive API
+- **References**
+    - https://encryptioner.github.io/personal-finance-app/
 
 ---
 

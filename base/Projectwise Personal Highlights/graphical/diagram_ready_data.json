@@ -15,7 +15,10 @@
     {"name": "CCSH Shell", "year": 2025, "category": "Systems", "complexity": 4, "tech": ["C", "Unix", "Cross-platform"], "type": "System Software"},
     {"name": "De-Encrypt Hub", "year": 2025, "category": "Security", "complexity": 2, "tech": ["JavaScript", "Cryptography", "Educational"], "type": "Security Tool"},
     {"name": "Laravel Learning Platform", "year": 2025, "category": "Educational", "complexity": 2, "tech": ["Laravel", "PHP", "Vue.js"], "type": "Learning Template"},
-    {"name": "Django Learning Platform", "year": 2025, "category": "Educational", "complexity": 2, "tech": ["Django", "Python"], "type": "Learning Template"}
+    {"name": "Django Learning Platform", "year": 2025, "category": "Educational", "complexity": 2, "tech": ["Django", "Python"], "type": "Learning Template"},
+    {"name": "Branchdiff", "year": 2026, "category": "Productivity", "complexity": 5, "tech": ["TypeScript", "React", "SQLite", "Git"], "type": "Developer Tool"},
+    {"name": "Public Websites and CGPA Calculator", "year": 2026, "category": "Educational", "complexity": 3, "tech": ["PWA", "JavaScript"], "type": "Free Web Utilities"},
+    {"name": "Personal Finance App", "year": 2026, "category": "Productivity", "complexity": 3, "tech": ["React", "Vite", "Google Drive API"], "type": "Zero-backend PWA"}
   ],
 
   "project_categories": {
@@ -97,7 +100,8 @@
     "2019": {"average": 4, "projects": 1, "peak": 4, "focus": "Real-time Systems"},
     "2022": {"average": 4.5, "projects": 2, "peak": 5, "focus": "Enterprise Frameworks"},
     "2024": {"average": 1, "projects": 1, "peak": 1, "focus": "Professional Polish"},
-    "2025": {"average": 3, "projects": 8, "peak": 5, "focus": "Innovation Explosion"}
+    "2025": {"average": 3, "projects": 8, "peak": 5, "focus": "Innovation Explosion"},
+    "2026": {"average": 4, "projects": 3, "peak": 5, "focus": "Developer Tooling"}
   },
 
   "innovation_milestones": [
@@ -107,7 +111,8 @@
     {"year": 2019, "milestone": "Real-time Communication", "impact": "Advanced Systems"},
     {"year": 2022, "milestone": "Enterprise Architecture", "impact": "Professional Development"},
     {"year": 2024, "milestone": "Professional Web Presence", "impact": "Portfolio Excellence"},
-    {"year": 2025, "milestone": "Browser-based AI Inference", "impact": "Revolutionary Innovation"}
+    {"year": 2025, "milestone": "Browser-based AI Inference", "impact": "Revolutionary Innovation"},
+    {"year": 2026, "milestone": "AI QA Tester", "impact": "Innovation"}
   ],
 
   "deployment_evolution": {
@@ -138,7 +143,7 @@
   },
 
   "open_source_impact": {
-    "total_projects": 16,
+    "total_projects": 19,
     "open_source_percentage": 100,
     "documentation_quality": "Comprehensive",
     "educational_focus": true,
