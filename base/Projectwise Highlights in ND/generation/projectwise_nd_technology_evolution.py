@@ -23,6 +23,8 @@ project_dir = os.path.dirname(script_dir)
 data_path = os.path.join(project_dir, 'graphical', 'diagram_ready_data.json')
 with open(data_path, 'r') as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Set style and colors
 plt.style.use('default')
@@ -40,7 +42,7 @@ gs_main = gridspec.GridSpec(3, 3, figure=fig, hspace=0.4, wspace=0.3,
 
 # Main title
 fig.suptitle('⚡ Nerddevs Professional Technology Evolution: Innovation & Stack Mastery\n'
-            'Comprehensive Technology Adoption & Growth Analysis (2019-2025)',
+            f'Comprehensive Technology Adoption & Growth Analysis (2019-{END_YEAR})',
             fontsize=18, fontweight='bold', y=0.96, color='#2C3E50')
 
 # 1. Technology Stack Timeline (Top - Full Width)
@@ -48,7 +50,7 @@ ax1 = fig.add_subplot(gs_main[0, :])
 tech_data = data['technology_stack_usage']
 
 # Prepare timeline data
-years = list(range(2019, 2026))
+years = list(range(2019, END_YEAR + 1))
 tech_categories = ['Frontend', 'Backend', 'Databases', 'Mobile', 'AI_ML']
 all_techs = []
 tech_years = []
@@ -96,7 +98,7 @@ for category_idx, category in enumerate(tech_categories):
 
 ax1.set_xlabel('Year', fontsize=12, fontweight='bold')
 ax1.set_title('🚀 Technology Adoption Timeline: Professional Stack Evolution', fontsize=14, fontweight='bold', pad=20)
-ax1.set_xlim(2018.5, 2025.5)
+ax1.set_xlim(2018.5, END_YEAR + 0.5)
 ax1.grid(True, alpha=0.3, axis='x')
 
 # Add category labels
@@ -107,7 +109,7 @@ for category, pos in category_positions.items():
 # Add gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2018.5, 2025.5, -1, y_pos], aspect='auto', cmap='viridis', alpha=0.1)
+ax1.imshow(gradient, extent=[2018.5, END_YEAR + 0.5, -1, y_pos], aspect='auto', cmap='viridis', alpha=0.1)
 
 # 2. Technology Category Distribution (Middle Left)
 ax2 = fig.add_subplot(gs_main[1, 0])

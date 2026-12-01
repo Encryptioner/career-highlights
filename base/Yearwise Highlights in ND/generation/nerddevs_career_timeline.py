@@ -13,6 +13,8 @@ plt.rcParams['font.size'] = 11
 file_path = "../graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create enhanced timeline figure
 fig = plt.figure(figsize=(20, 12))
@@ -33,7 +35,7 @@ ax1 = fig.add_subplot(gs[0, 0])
 # Create gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2018.5, 2025.5, 0, 10], aspect='auto', cmap='viridis', alpha=0.1)
+ax1.imshow(gradient, extent=[2018.5, END_YEAR + 0.5, 0, 10], aspect='auto', cmap='viridis', alpha=0.1)
 
 # Plot projects as bars with gradient colors
 bars = ax1.bar(df["year"], df["projects"],
@@ -50,7 +52,7 @@ complexity_line = ax1_twin.plot(df["year"], df["complexity"], color=nerddevs_pri
 # Add role progression background colors
 role_transitions = [(2018.5, 2021.5, nerddevs_secondary, 'Software Engineer'),
                     (2021.5, 2023.5, '#F39C12', 'Senior Software Engineer'),
-                    (2023.5, 2025.5, nerddevs_primary, 'Lead Software Engineer')]
+                    (2023.5, END_YEAR + 0.5, nerddevs_primary, 'Lead Software Engineer')]
 
 for start, end, color, role in role_transitions:
     ax1.axvspan(start, end, alpha=0.1, color=color, zorder=1)
@@ -73,14 +75,14 @@ for i, row in df.iterrows():
                      edgecolor='white', linewidth=1))
 
 # Styling
-ax1.set_title("Project Evolution & Technical Growth (2019-2025)",
+ax1.set_title(f"Project Evolution & Technical Growth (2019-{END_YEAR})",
              fontsize=16, fontweight='bold', color='#2C3E50', pad=15)
 ax1.set_xlabel("Year", fontsize=14, fontweight='bold')
 ax1.set_ylabel("Number of Projects", fontsize=14, fontweight='bold')
 ax1_twin.set_ylabel("Technical Complexity Level", fontsize=14, fontweight='bold', color=nerddevs_primary)
 ax1.grid(True, alpha=0.3, axis='y')
 ax1.set_facecolor(bg_color)
-ax1.set_xlim(2018.5, 2025.5)
+ax1.set_xlim(2018.5, END_YEAR + 0.5)
 ax1.set_ylim(0, 10)
 ax1_twin.set_ylim(1, 6)
 
@@ -151,7 +153,7 @@ for i, (_, row) in enumerate(role_df.iterrows()):
 
     start_year += row["duration"]
 
-ax3.set_xlim(2018.5, 2025.5)
+ax3.set_xlim(2018.5, END_YEAR + 0.5)
 ax3.set_ylim(-0.5, len(role_df)*1.5)
 ax3.set_title("Career Progression & Role Evolution", fontsize=14, fontweight='bold', color='#2C3E50')
 ax3.set_xlabel("Years", fontsize=12, fontweight='bold')
@@ -213,16 +215,16 @@ for i, (_, row) in enumerate(milestone_df.iterrows()):
                 arrowprops=dict(arrowstyle='->', color=color, lw=2))
 
 # Draw main timeline
-ax5.plot([2018.5, 2025.5], [timeline_y, timeline_y],
+ax5.plot([2018.5, END_YEAR + 0.5], [timeline_y, timeline_y],
          color='#34495E', linewidth=6, alpha=0.8, zorder=5)
 
 # Add year markers
-for year in range(2019, 2026):
+for year in range(2019, END_YEAR + 1):
     ax5.axvline(x=year, color='#BDC3C7', linestyle='--', alpha=0.5, zorder=1)
     ax5.text(year, -0.7, str(year), ha='center', va='center',
             fontsize=10, fontweight='bold', color='#7F8C8D')
 
-ax5.set_xlim(2018.5, 2025.5)
+ax5.set_xlim(2018.5, END_YEAR + 0.5)
 ax5.set_ylim(-0.8, 0.8)
 ax5.set_title("Key Innovation & Achievement Milestones Timeline",
              fontsize=16, fontweight='bold', color='#2C3E50')

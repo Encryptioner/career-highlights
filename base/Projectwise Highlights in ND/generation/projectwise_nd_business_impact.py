@@ -23,6 +23,8 @@ project_dir = os.path.dirname(script_dir)
 data_path = os.path.join(project_dir, 'graphical', 'diagram_ready_data.json')
 with open(data_path, 'r') as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Set style and colors
 plt.style.use('default')
@@ -99,12 +101,12 @@ ax1.set_ylabel('User Impact Scale (Log Scale)', fontsize=12, fontweight='bold')
 ax1.set_title('🚀 Professional Projects: User Impact vs Timeline Analysis\nBubble size represents complexity + user scale', fontsize=14, fontweight='bold', pad=20)
 ax1.set_yscale('log')
 ax1.grid(True, alpha=0.3)
-ax1.set_xlim(2018.5, 2025.5)
+ax1.set_xlim(2018.5, END_YEAR + 0.5)
 
 # Add gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2018.5, 2025.5, min(user_impacts)*0.1, max(user_impacts)*1.5],
+ax1.imshow(gradient, extent=[2018.5, END_YEAR + 0.5, min(user_impacts)*0.1, max(user_impacts)*1.5],
           aspect='auto', cmap='Blues', alpha=0.1)
 
 # 2. Business Domain Distribution (Top Right)
@@ -221,7 +223,7 @@ ax5.grid(True, alpha=0.3, axis='x')
 ax6 = fig.add_subplot(gs_main[2, 0])
 
 # Create timeline showing business value progression
-years_range = list(range(2019, 2026))
+years_range = list(range(2019, END_YEAR + 1))
 cumulative_projects = []
 cumulative_users = []
 

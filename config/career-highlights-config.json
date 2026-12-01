@@ -61,28 +61,28 @@
       "name": "Personal Career",
       "color": "#4ECDC4",
       "description": "Individual career progression and growth",
-      "timeline": "2016-2025",
+      "timeline": "2016-2026",
       "key_metrics": ["9+ Years Experience", "17+ Personal Projects", "Technology Evolution"]
     },
     "professional": {
       "name": "Nerddevs Professional",
       "color": "#45B7D1",
-      "description": "7-year professional journey (2019-2025)",
-      "timeline": "2019-2025",
+      "description": "7-year professional journey (2019-2026)",
+      "timeline": "2019-2026",
       "key_metrics": ["7 Years", "Lead Engineer", "200K+ Users Served"]
     },
     "personal-projects": {
       "name": "Personal Projects",
       "color": "#96CEB4",
-      "description": "17+ projects spanning 2016-2025",
-      "timeline": "2016-2025",
+      "description": "17+ projects spanning 2016-2026",
+      "timeline": "2016-2026",
       "key_metrics": ["17+ Projects", "Java → NPM Packages Evolution", "Cross-Platform"]
     },
     "professional-projects": {
       "name": "Nerddevs Projects",
       "color": "#FF9F43",
       "description": "18+ professional projects and solutions",
-      "timeline": "2019-2025",
+      "timeline": "2019-2026",
       "key_metrics": ["18+ Projects", "Enterprise Solutions", "AI/ML Integration"]
     }
   },
@@ -224,7 +224,7 @@
       "category": "projects",
       "domain": "personal-projects",
       "file": "projectwise_comprehensive_dashboard.png",
-      "description": "Complete overview of 17+ personal projects spanning 2016-2025",
+      "description": "Complete overview of 17+ personal projects spanning 2016-2026",
       "metrics": ["17+ Projects", "9 Years", "Java → NPM Packages Evolution"],
       "featured": true,
       "tags": ["projects", "portfolio", "personal", "evolution"],
@@ -238,7 +238,7 @@
       "domain": "personal-projects",
       "file": "projectwise_innovation_timeline.png",
       "description": "Timeline of personal project innovations and technological breakthroughs",
-      "metrics": ["2016-2025", "Technology Evolution", "Innovation Milestones"],
+      "metrics": ["2016-2026", "Technology Evolution", "Innovation Milestones"],
       "featured": false,
       "tags": ["innovation", "timeline", "breakthrough", "evolution"],
       "size": "1600x1200",

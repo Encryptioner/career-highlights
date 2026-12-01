@@ -14,6 +14,8 @@ plt.rcParams['font.size'] = 10
 file_path = "../graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create figure for technology mastery analysis
 fig = plt.figure(figsize=(20, 14))
@@ -308,7 +310,7 @@ ax8.set_facecolor(bg_color)
 ax9 = fig.add_subplot(gs[2, 2])
 
 # Focus on 2024-2025 skills
-recent_years = ['2024', '2025']
+recent_years = [str(END_YEAR - 1), str(END_YEAR)]
 recent_skills = []
 for year in recent_years:
     recent_skills.extend(skills_by_year.get(year, []))
@@ -330,14 +332,14 @@ bars = ax9.barh(range(len(skills)), skill_counts,
 
 ax9.set_yticks(range(len(skills)))
 ax9.set_yticklabels(skills, fontsize=10, fontweight='bold')
-ax9.set_title("Recent Technology Focus\n(2024-2025 Highlights)",
+ax9.set_title(f"Recent Technology Focus\n({END_YEAR - 1}-{END_YEAR} Highlights)",
               fontsize=14, fontweight='bold', color='#2C3E50')
 ax9.set_xlabel("Skill Mentions", fontsize=12, fontweight='bold')
 ax9.grid(True, alpha=0.3, axis='x')
 ax9.set_facecolor(bg_color)
 
 # Overall styling and title
-fig.suptitle("Nerddevs Technology Mastery & Skills Development Analysis\nComprehensive Technical Growth Visualization (2019-2025)",
+fig.suptitle(f"Nerddevs Technology Mastery & Skills Development Analysis\nComprehensive Technical Growth Visualization (2019-{END_YEAR})",
             fontsize=22, fontweight='bold', color='#2C3E50', y=0.98)
 
 # Add bottom note

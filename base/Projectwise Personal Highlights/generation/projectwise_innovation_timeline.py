@@ -14,6 +14,8 @@ plt.rcParams['font.size'] = 11
 file_path = "../graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create innovation timeline figure
 fig = plt.figure(figsize=(22, 14))
@@ -34,7 +36,7 @@ ax1 = fig.add_subplot(gs[0, :2])
 # Create gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2015.5, 2025.5, 0, 6], aspect='auto', cmap='viridis', alpha=0.08)
+ax1.imshow(gradient, extent=[2015.5, END_YEAR + 0.5, 0, 6], aspect='auto', cmap='viridis', alpha=0.08)
 
 # Create scatter plot with project complexity and categories
 categories = df["category"].unique()
@@ -63,7 +65,7 @@ for _, row in df.iterrows():
 phases = [(2016, 2018, 'Foundation & Learning', secondary_color, 'Phase 1'),
           (2019, 2019, 'Advanced Systems', '#F39C12', 'Phase 2'),
           (2022, 2022, 'Enterprise Architecture', '#9B59B6', 'Phase 3'),
-          (2024, 2025, 'Innovation Explosion', primary_color, 'Phase 4')]
+          (2024, END_YEAR, 'Innovation Explosion', primary_color, 'Phase 4')]
 
 for start, end, phase, color, label in phases:
     if start == end:
@@ -84,7 +86,7 @@ ax1.set_xlabel("Year", fontsize=14, fontweight='bold')
 ax1.set_ylabel("Project Complexity Level", fontsize=14, fontweight='bold')
 ax1.grid(True, alpha=0.3)
 ax1.set_facecolor(bg_color)
-ax1.set_xlim(2015.5, 2025.5)
+ax1.set_xlim(2015.5, END_YEAR + 0.5)
 ax1.set_ylim(0, 6)
 ax1.legend(loc='upper left', bbox_to_anchor=(0, 1), ncol=2, fontsize=9)
 
@@ -379,7 +381,7 @@ for year in all_years:
                 color='white')
 
 # Draw main timeline
-ax9.plot([2015.5, 2025.5], [timeline_y, timeline_y],
+ax9.plot([2015.5, END_YEAR + 0.5], [timeline_y, timeline_y],
          color='#34495E', linewidth=6, alpha=0.8, zorder=5)
 
 # Add development phases as background
@@ -387,7 +389,7 @@ for start, end, phase, color, label in phases:
     if start != end:
         ax9.axvspan(start - 0.4, end + 0.4, alpha=0.1, color=color, zorder=1)
 
-ax9.set_xlim(2015.5, 2025.5)
+ax9.set_xlim(2015.5, END_YEAR + 0.5)
 ax9.set_ylim(-0.8, 0.8)
 ax9.set_xlabel("Year", fontsize=14, fontweight='bold')
 ax9.set_title("Complete Project Timeline Overview: All Personal Projects & Innovations",
@@ -400,7 +402,7 @@ ax9.grid(True, alpha=0.3, axis='x')
 ax9.set_facecolor(bg_color)
 
 # Overall styling and title
-fig.suptitle("Personal Project Innovation Timeline: Technology Evolution & Creative Excellence\nComprehensive Analysis of Open Source Development Journey (2016-2025)",
+fig.suptitle(f"Personal Project Innovation Timeline: Technology Evolution & Creative Excellence\nComprehensive Analysis of Open Source Development Journey (2016-{END_YEAR})",
             fontsize=22, fontweight='bold', color='#2C3E50', y=0.98)
 
 # Add bottom note

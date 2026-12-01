@@ -14,6 +14,8 @@ sns.set_palette("husl")
 file_path = "../../Yearwise Highlights in ND/graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Extract the career timeline data
 timeline = data["career_timeline"]
@@ -29,7 +31,7 @@ ax1 = fig.add_subplot(gs[0, :])
 # Create gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2018.5, 2025.5, 0, 10], aspect='auto', cmap='viridis', alpha=0.1)
+ax1.imshow(gradient, extent=[2018.5, END_YEAR + 0.5, 0, 10], aspect='auto', cmap='viridis', alpha=0.1)
 
 # Plot projects as bars with gradient effect
 bars = ax1.bar(df["year"], df["projects"], color=['#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FCEA2B', '#FF9F43', '#A29BFE'],
@@ -78,7 +80,7 @@ ax1.grid(True, alpha=0.3, linestyle='--')
 ax1.set_facecolor('#FAFAFA')
 ax1.spines['top'].set_visible(False)
 ax1.spines['right'].set_visible(False)
-ax1.set_xlim(2018.5, 2025.5)
+ax1.set_xlim(2018.5, END_YEAR + 0.5)
 ax1.set_ylim(0, max(df["projects"]) + 2)
 
 # Legend
@@ -149,8 +151,8 @@ for i, (idx, row) in enumerate(milestone_df.iterrows()):
                 arrowprops=dict(arrowstyle='->', color=color, lw=1.5))
 
 # Draw timeline line
-ax4.plot([2019, 2025], [0, 0], color='#34495E', linewidth=3, alpha=0.7)
-ax4.set_xlim(2018.5, 2025.5)
+ax4.plot([2019, END_YEAR], [0, 0], color='#34495E', linewidth=3, alpha=0.7)
+ax4.set_xlim(2018.5, END_YEAR + 0.5)
 ax4.set_ylim(-0.4, 0.4)
 ax4.set_xlabel("Year", fontsize=12, fontweight='bold', color='#2C3E50')
 ax4.set_title("Innovation Milestones Timeline", fontsize=14, fontweight='bold', color='#2C3E50')

@@ -15,6 +15,8 @@ plt.rcParams['font.size'] = 10
 file_path = "../graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create the comprehensive project dashboard
 fig = plt.figure(figsize=(24, 16))
@@ -37,7 +39,7 @@ df = pd.DataFrame(projects_timeline)
 
 # Create gradient background
 gradient = np.linspace(0, 1, 256).reshape(1, -1)
-ax_main.imshow(gradient, extent=[2015.5, 2025.5, 0, 6], aspect='auto', cmap='plasma', alpha=0.05)
+ax_main.imshow(gradient, extent=[2015.5, END_YEAR + 0.5, 0, 6], aspect='auto', cmap='plasma', alpha=0.05)
 
 # Plot projects by complexity with year grouping
 years = df["year"].unique()
@@ -65,7 +67,7 @@ for year, count in year_project_counts.items():
 phases = [(2016, 2018, 'Foundation', secondary_color),
           (2019, 2019, 'Real-time', '#F39C12'),
           (2022, 2022, 'Enterprise', '#9B59B6'),
-          (2024, 2025, 'Innovation Boom', primary_color)]
+          (2024, END_YEAR, 'Innovation Boom', primary_color)]
 
 for start, end, phase, color in phases:
     if start == end:
@@ -87,7 +89,7 @@ ax_main.set_ylabel("Number of Projects", fontsize=14, fontweight='bold')
 ax_main_twin.set_ylabel("Average Complexity Level", fontsize=14, fontweight='bold', color=primary_color)
 ax_main.grid(True, alpha=0.3)
 ax_main.set_facecolor(bg_color)
-ax_main.set_xlim(2015.5, 2025.5)
+ax_main.set_xlim(2015.5, END_YEAR + 0.5)
 ax_main.set_ylim(0, 6)
 ax_main_twin.set_ylim(0, 6)
 
@@ -375,15 +377,15 @@ for i, (_, row) in enumerate(milestone_df.iterrows()):
                           color='white')
 
 # Draw main timeline
-ax_innovation.plot([2015.5, 2025.5], [timeline_y, timeline_y],
+ax_innovation.plot([2015.5, END_YEAR + 0.5], [timeline_y, timeline_y],
                   color='#34495E', linewidth=6, alpha=0.8, zorder=5)
 
 # Add year markers
-for year in range(2016, 2026):
-    if year in [2016, 2017, 2018, 2019, 2022, 2024, 2025]:  # Years with projects
+for year in range(2016, END_YEAR + 1):
+    if year in [2016, 2017, 2018, 2019, 2022, 2024, 2025, END_YEAR]:  # Years with projects
         ax_innovation.axvline(x=year, color=primary_color, linestyle='--', alpha=0.3, zorder=1)
 
-ax_innovation.set_xlim(2015.5, 2025.5)
+ax_innovation.set_xlim(2015.5, END_YEAR + 0.5)
 ax_innovation.set_ylim(-0.8, 0.8)
 ax_innovation.set_xlabel("Year", fontsize=14, fontweight='bold')
 ax_innovation.set_title("Innovation & Achievement Milestones Timeline",
@@ -396,7 +398,7 @@ ax_innovation.grid(True, alpha=0.3, axis='x')
 ax_innovation.set_facecolor(bg_color)
 
 # Overall title and styling
-fig.suptitle("Personal Project Portfolio: Innovation Journey & Technical Excellence Dashboard\nOpen Source Development & Cutting-Edge Technology Exploration (2016-2025)",
+fig.suptitle(f"Personal Project Portfolio: Innovation Journey & Technical Excellence Dashboard\nOpen Source Development & Cutting-Edge Technology Exploration (2016-{END_YEAR})",
             fontsize=24, fontweight='bold', color='#2C3E50', y=0.94)
 
 # Add bottom note

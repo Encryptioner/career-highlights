@@ -22,6 +22,8 @@ project_dir = os.path.dirname(script_dir)
 data_path = os.path.join(project_dir, 'graphical', 'diagram_ready_data.json')
 with open(data_path, 'r') as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Set style and colors
 plt.style.use('default')
@@ -39,7 +41,7 @@ gs_main = gridspec.GridSpec(4, 4, figure=fig, hspace=0.4, wspace=0.3,
 
 # Main title
 fig.suptitle('🚀 Nerddevs Professional Project Portfolio: Revolutionary AI & Enterprise Solutions\n'
-            'Comprehensive Analysis of 18+ Projects Across 8 Industry Sectors (2019-2025)',
+            f'Comprehensive Analysis of 18+ Projects Across 8 Industry Sectors (2019-{END_YEAR})',
             fontsize=20, fontweight='bold', y=0.96, color='#2C3E50')
 
 # 1. Projects Timeline (Top Left - Large)
@@ -69,13 +71,13 @@ ax1.set_yticks(y_positions)
 ax1.set_yticklabels(project_names, fontsize=9)
 ax1.set_xlabel('Year', fontsize=12, fontweight='bold')
 ax1.set_title('🎯 Professional Project Timeline: AI & Enterprise Solutions Evolution', fontsize=14, fontweight='bold', pad=20)
-ax1.set_xlim(2018.5, 2025.5)
+ax1.set_xlim(2018.5, END_YEAR + 0.5)
 ax1.grid(True, alpha=0.3, axis='x')
 
 # Add gradient background
 gradient = np.linspace(0, 1, 256).reshape(256, -1)
 gradient = np.vstack((gradient, gradient))
-ax1.imshow(gradient, extent=[2018.5, 2025.5, -1, len(projects)], aspect='auto', cmap='Blues', alpha=0.1)
+ax1.imshow(gradient, extent=[2018.5, END_YEAR + 0.5, -1, len(projects)], aspect='auto', cmap='Blues', alpha=0.1)
 
 # 2. Category Distribution (Top Right)
 ax2 = fig.add_subplot(gs_main[0, 2:])
@@ -103,7 +105,7 @@ ax3 = fig.add_subplot(gs_main[1, :2])
 tech_data = data['technology_stack_usage']
 
 # Prepare data for stacked area chart
-years = list(range(2019, 2026))
+years = list(range(2019, END_YEAR + 1))
 tech_categories = ['Frontend', 'Backend', 'Databases', 'Mobile', 'AI_ML']
 category_totals = {cat: [] for cat in tech_categories}
 
@@ -258,7 +260,7 @@ metrics_text = f"""
 🏢 Industry Categories: {total_categories}
 👥 Peak User Impact: {max_users:,}
 ⭐ Average Complexity: {avg_complexity:.1f}/5
-🚀 Active Period: 2019-2025
+🚀 Active Period: 2019-{END_YEAR}
 💼 Professional Focus: AI & Enterprise Solutions
 
 🔥 Revolutionary Projects:

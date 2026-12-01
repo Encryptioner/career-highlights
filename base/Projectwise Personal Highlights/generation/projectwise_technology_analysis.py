@@ -15,6 +15,8 @@ plt.rcParams['font.size'] = 10
 file_path = "../graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create technology analysis figure
 fig = plt.figure(figsize=(20, 14))
@@ -392,7 +394,7 @@ ax8.set_facecolor(bg_color)
 ax9 = fig.add_subplot(gs[2, 2])
 
 # Focus on 2024-2025 technologies (modern innovations)
-modern_projects = df[df["year"] >= 2024]
+modern_projects = df[df["year"] >= END_YEAR - 1]
 modern_technologies = []
 for _, project in modern_projects.iterrows():
     modern_technologies.extend(project["tech"])
@@ -414,13 +416,13 @@ if top_modern_techs:
     # Add center circle
     centre_circle = Circle((0,0), 0.4, fc='white', linewidth=2, edgecolor='#2C3E50')
     ax9.add_artist(centre_circle)
-    ax9.text(0, 0, '2024-2025\nModern\nTech', ha='center', va='center',
+    ax9.text(0, 0, f'{END_YEAR - 1}-{END_YEAR}\nModern\nTech', ha='center', va='center',
             fontsize=11, fontweight='bold', color='#2C3E50')
 
     # Create legend
     ax9.legend(wedges, tech_names, loc='center left', bbox_to_anchor=(1, 0.5), fontsize=9)
 
-ax9.set_title("Modern Technology\nFocus (2024-2025)", fontsize=14, fontweight='bold', color='#2C3E50')
+ax9.set_title(f"Modern Technology\nFocus ({END_YEAR - 1}-{END_YEAR})", fontsize=14, fontweight='bold', color='#2C3E50')
 
 # Overall styling and title
 fig.suptitle("Personal Projects Technology Analysis: Skills Evolution & Innovation Patterns",

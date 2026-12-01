@@ -8,6 +8,8 @@ import seaborn as sns
 file_path = "../../Yearwise Highlights in ND/graphical/diagram_ready_data.json"
 with open(file_path, "r") as f:
     data = json.load(f)
+    # latest year present in the data, so charts extend automatically
+    END_YEAR = max(int(y) for y in __import__('re').findall(r'20[12]\d', json.dumps(data)))
 
 # Create figure with subplots for technology insights
 fig = plt.figure(figsize=(20, 14))
