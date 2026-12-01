@@ -14,7 +14,7 @@ Tags: Special Entry
 
 ---
 
-# Overall Journey (2019 - 2025)
+# Overall Journey (2019 - 2026)
 
 I started my career as a Software Engineer, always eager to take on challenges and work across different technologies. From the beginning, I explored a wide range of projects—ERP systems, mobile apps, MVPs, Shopify stores, LMS platforms, and more—never limiting myself to one stack or domain. I worked on both legacy systems and greenfield projects, always aiming to deliver maintainable, business-driven solutions.
 
@@ -1155,6 +1155,11 @@ Throughout each stage of my career, I have stayed true to a few principles: lear
 - Cutting-edge AI integration with real-time capabilities
 - Zero-downtime system migrations and enterprise-grade solutions
 - Strategic mentorship and cross-functional team leadership
+
+### **2026**: Product Scale-Up & Multi-Stream Delivery
+- Multi-stream delivery across a school-management product, a platform transition and new client work
+- Payments, billing and usage insights at scale, with multi-node deployments
+- AI-assisted engineering with automated QA and security hardening
 
 ### **Core Growth Trajectory**
 - **Technical Evolution**: Foundation building → Enterprise architecture → AI innovation

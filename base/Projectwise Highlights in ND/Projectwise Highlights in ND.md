@@ -14,7 +14,7 @@ Tags: Special Entry
 
 ---
 
-# Overall Journey (2019 - 2025)
+# Overall Journey (2019 - 2026)
 
 Throughout my career, I have consistently embraced challenges and pursued excellence across a wide range of technologies and domains. From ERP systems to mobile apps, and from legacy systems to greenfield projects, I have consistently chosen tools and approaches that are best aligned with business needs. My journey has taken me from Software Engineer to Lead Software Engineer, marked by both technical growth and leadership development.
 

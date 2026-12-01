@@ -12,7 +12,7 @@ Tags: Special Entry
 
 ---
 
-# Overall Journey (2016 - 2025)
+# Overall Journey (2016 - 2026)
 
 Throughout my personal development journey, I have consistently embraced challenges and pursued excellence across a wide range of technologies and domains. From academic projects to innovative open-source contributions, and from traditional applications to cutting-edge AI systems, I have consistently chosen tools and approaches that push the boundaries of what's possible while sharing knowledge with the community.
 
