@@ -31,7 +31,7 @@ At the core, my focus has always been on building maintainable, impactful soluti
 **Contribution Overview:** As team lead, bootstrapped a school-management product from an empty repository to a dev server with an automated deployment pipeline in about two weeks, then extended it with payments, usage reporting and QA-driven fixes.
 
 - **Key Tools**
-    - Vite, TypeScript, Tailwind CSS, Bitbucket Pipelines, AWS S3 and CloudFront, nginx
+    - Vite, React, TypeScript, Tailwind CSS, PostgreSQL, Bitbucket Pipelines, AWS S3 and CloudFront, nginx
 
 ### Root and Company Admin (Full-Stack Website)
 
